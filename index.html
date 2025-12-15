@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text mask animation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sekuya&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Sekuya", system-ui;
+
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 150px;
+            font-weight: bold;
+            background-image: url(https://png.pngtree.com/thumb_back/fw800/background/20241106/pngtree-moonlit-night-background-with-sky-image_16437784.jpg);
+            background-size: cover;
+            background-position:0% 50%;
+            background-clip: text;
+            color: transparent;
+            animation: move 10s linear infinite;
+            letter-spacing: 2px;
+        }
+
+        @keyframes move {
+            from{
+                background-position-X:0px ;
+            }
+            to{
+                background-position-X:-999px ;
+            }
+        }
+
+        @media (max-width: 768px) {
+    body {
+        overflow: hidden;
+    }
+
+    h1 {
+        font-size: 90px;
+        transform: rotate(90deg);
+        transform-origin: center;
+        white-space: nowrap;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CHANDRU</h1>
+
+</body>
+
+</html>
